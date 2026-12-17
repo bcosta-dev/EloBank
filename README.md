@@ -47,24 +47,23 @@ Organizo os requisitos, as regras de negócio e as histórias de usuário no Jir
 
 ### Testes da Landing Page
 
-Concluí a primeira etapa de testes funcionais da Landing Page, abrangendo duas histórias de usuário:
+Os testes funcionais da Landing Page abrangem histórias de usuário como:
 
 - **EL-3:** Navegação pela página inicial.
 - **EL-4:** Navegação em dispositivos móveis.
 
 Foram realizados testes de carregamento, navegação entre seções, funcionamento do FAQ, responsividade e acessibilidade básica por teclado.
 
-**Resultados da execução final:**
+**Resultados atuais do projeto:**
 
 | Indicador | Resultado |
 |---|---|
-| Casos de teste executados | 10 |
-| Casos aprovados | 10 |
-| Defeitos identificados | 1 |
-| Defeitos corrigidos | 1 |
-| Defeitos pendentes | 0 |
+| Casos de teste documentados | 62 |
+| Casos executados manualmente | 51 |
+| Defeitos registrados | 12 |
+| Testes automatizados | 38 |
 
-Durante os testes, identifiquei um problema na navegação contextual da página, registrado como **EL-5** no Jira.
+Entre os 12 defeitos registrados, um problema na navegação contextual da página foi registrado como **EL-5** no Jira.
 
 Após a correção, executei novamente o teste e confirmei que o comportamento estava de acordo com o esperado.
 
