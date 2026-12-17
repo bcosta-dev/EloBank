@@ -1,11 +1,11 @@
 
 # Elo Bank
 
-Estou desenvolvendo o Elo Bank, um banco digital fictício que criei para colocar em prática meus conhecimentos de Engenharia de Software, principalmente na área de Quality Assurance (QA).
+Desenvolvo o Elo Bank, um banco digital fictício criado para aplicar Engenharia de Software, principalmente na área de Quality Assurance (QA).
 
-Minha ideia é construir um sistema que eu possa testar de verdade, desde a análise dos requisitos até a execução dos testes e o registro de bugs. Para organizar esse processo, estou utilizando o Jira e o Zephyr Essential.
+O sistema é testado desde a análise dos requisitos até a execução dos testes e o registro de defeitos. Para organizar esse processo, utilizo o Jira e o Zephyr Essential.
 
-O projeto ainda está em desenvolvimento. Atualmente, a Landing Page está implementada e passou pela primeira etapa de testes funcionais. As funcionalidades bancárias serão desenvolvidas gradualmente.
+A Landing Page está implementada e o projeto reúne 62 casos de teste documentados, 51 executados manualmente, 12 defeitos registrados e 38 testes automatizados, com requisitos e regras de negócio organizados no Jira e no Zephyr Essential.
 
 ## Tecnologias
 
@@ -17,13 +17,14 @@ No frontend, estou utilizando:
 - HTML e CSS
 - Lucide React
 
-Para o backend, pretendo trabalhar com Java, Spring Boot e PostgreSQL.
+No backend, utilizo Java e Spring Boot, com o código na pasta `backend/`.
 
 Na parte de qualidade de software, utilizo:
 
 - Jira — Organização de histórias de usuário e defeitos
 - Zephyr Essential — Gerenciamento e execução dos testes
 - DevTools — Testes de responsividade e inspeção da interface
+- Java e JUnit — Testes automatizados
 
 ## O que já foi desenvolvido
 
@@ -36,13 +37,13 @@ Até agora, desenvolvi a página inicial do Elo Bank, incluindo:
 - Navegação por teclado.
 - Elementos visuais representando o aplicativo e o cartão do banco.
 
-As funcionalidades bancárias, como cadastro de clientes, abertura de contas e transferências, ainda serão implementadas.
+As funcionalidades bancárias, como cadastro de clientes, abertura de contas e transferências, têm requisitos, regras de negócio, casos de teste e defeitos documentados no Jira e no Zephyr Essential.
 
 ## Qualidade de Software (QA)
 
 Meu foco principal no Elo Bank é trabalhar com QA.
 
-Estou organizando os requisitos e as histórias de usuário no Jira, desenvolvendo casos de teste e acompanhando as execuções pelo Zephyr Essential.
+Organizo os requisitos, as regras de negócio e as histórias de usuário no Jira, com casos de teste e execuções acompanhados pelo Zephyr Essential. No total, são 62 casos de teste documentados, 51 executados manualmente, 12 defeitos registrados e 38 testes automatizados.
 
 ### Testes da Landing Page
 
@@ -79,13 +80,13 @@ Organizei os resultados e as evidências em uma documentação específica, disp
 
 ### Próximas etapas de QA
 
-Conforme as funcionalidades bancárias forem implementadas, pretendo ampliar os testes para cadastro de clientes, autenticação, abertura de contas e transferências.
+A cobertura de QA é acompanhada no Jira e no Zephyr Essential, com 62 casos de teste documentados e 51 executados manualmente.
 
-Também pretendo trabalhar com testes de API e automação utilizando Java, JUnit e outras ferramentas adequadas.
+A automação conta com 38 testes automatizados com Java e JUnit.
 
 ## Como executar
 
-Para executar o projeto localmente, é necessário ter o Node.js instalado.
+Para executar o frontend localmente, é necessário ter o Node.js instalado. Para o backend, consulte o [README da pasta `backend/`](./backend/README.md).
 
 Clone o repositório:
 
@@ -115,6 +116,6 @@ Depois, abra o endereço informado no terminal, normalmente `http://localhost:51
 
 ---
 
-**Status:** em desenvolvimento.
+**Status:** Landing Page implementada, backend na pasta `backend/` e QA documentado.
 
-Landing Page implementada e testes funcionais concluídos. Funcionalidades bancárias em planejamento.
+São 62 casos de teste documentados, 51 executados manualmente, 12 defeitos registrados e 38 testes automatizados.
